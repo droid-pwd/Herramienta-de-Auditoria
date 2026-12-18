@@ -44,10 +44,6 @@ Herramienta ligera de administración y auditoría básica de seguridad desarrol
 
 ## Vista previa del menú
 
-```text
-┏━┓╻ ╻╺┳┓╻╺┳╸   ╺┳╸┏━┓┏━┓╻  
-┣━┫┃ ┃ ┃┃┃ ┃     ┃ ┃ ┃┃ ┃┃  
-╹ ╹┗━┛╺┻┛╹ ╹     ╹ ┗━┛┗━┛┗━╸
 
  1. Escanear Puertos del servidor Actual.
  2. Buscar Archivos con permisos SUID.
