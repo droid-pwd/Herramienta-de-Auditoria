@@ -31,14 +31,14 @@ Herramienta ligera de administración y auditoría básica de seguridad desarrol
 
 2. **Otorga permisos de ejecución al script:**
    ```bash
-   chmod +x audit_tool.sh
+   chmod +x script.sh
    ```
 
 3. **Ejecuta la herramienta:**
    ```bash
-   ./audit_tool.sh
+   ./script.sh
    ```
-   *(Nota: Para que la búsqueda de archivos SUID inspeccione todo el sistema sin restricciones, se recomienda ejecutarlo con privilegios de administrador mediante `sudo ./audit_tool.sh`).*
+   *(Nota: Para que la búsqueda de archivos SUID inspeccione todo el sistema sin restricciones, se recomienda ejecutarlo con privilegios de administrador mediante `sudo ./script`).*
 
 ---
 
